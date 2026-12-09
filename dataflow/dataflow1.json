@@ -23,7 +23,7 @@
 				"     allowSchemaDrift: true,",
 				"     validateSchema: false,",
 				"     ignoreNoFilesFound: false,",
-				"     wildcardPaths:['*'],",
+				"     wildcardPaths:['*/*/*/'],",
 				"     partitionBy('hash', 1)) ~> source1"
 			]
 		}
