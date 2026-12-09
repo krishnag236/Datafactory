@@ -8,6 +8,9 @@
 		"LS_DestinationGen2_accountKey": {
 			"value": ""
 		},
+		"LS_DestinationGen2_properties_typeProperties_url": {
+			"value": "https://samplearea01.dfs.core.windows.net/"
+		},
 		"LS_Keyvault_properties_typeProperties_baseUrl": {
 			"value": "https://project01keyvault001.vault.azure.net/"
 		},
@@ -19,9 +22,6 @@
 		},
 		"LS_Onpremsqlserver_properties_typeProperties_userName": {
 			"value": "ramu236"
-		},
-		"LS_DestinationGen2_properties_typeProperties_url": {
-			"value": "https://samplearea01.dfs.core.windows.net/"
 		}
 	}
 }
