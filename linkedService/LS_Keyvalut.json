@@ -1,0 +1,10 @@
+{
+	"name": "LS_Keyvalut",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://projectkeyvault01.vault.azure.net/"
+		}
+	}
+}
