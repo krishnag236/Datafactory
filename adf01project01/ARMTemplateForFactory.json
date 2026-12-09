@@ -380,15 +380,9 @@
 						"type": "SecureString",
 						"value": "[parameters('LS_DestinationGen2_accountKey')]"
 					}
-				},
-				"connectVia": {
-					"referenceName": "VM-integrationruntime",
-					"type": "IntegrationRuntimeReference"
 				}
 			},
-			"dependsOn": [
-				"[concat(variables('factoryId'), '/integrationRuntimes/VM-integrationruntime')]"
-			]
+			"dependsOn": []
 		},
 		{
 			"name": "[concat(parameters('factoryName'), '/LS_Keyvault')]",
