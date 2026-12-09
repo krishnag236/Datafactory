@@ -10,7 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "cust",
+				"folderPath": "cust/2026/12/09",
 				"fileSystem": "bronze"
 			},
 			"columnDelimiter": ",",
