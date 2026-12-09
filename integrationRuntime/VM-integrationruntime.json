@@ -1,0 +1,6 @@
+{
+	"name": "VM-integrationruntime",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
