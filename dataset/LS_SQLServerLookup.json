@@ -1,0 +1,12 @@
+{
+	"name": "LS_SQLServerLookup",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_Onpremsqlserver",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	}
+}
