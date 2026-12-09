@@ -1,0 +1,27 @@
+{
+	"name": "LS_Onpremsqlserver",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": "Onperm-project",
+			"database": "myproject",
+			"encrypt": "mandatory",
+			"trustServerCertificate": true,
+			"authenticationType": "SQL",
+			"userName": "ramu236",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_Keyvault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "SqlserverPassword"
+			}
+		},
+		"connectVia": {
+			"referenceName": "VM-integrationruntime",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
