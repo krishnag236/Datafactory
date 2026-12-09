@@ -405,6 +405,33 @@
 								}
 							]
 						}
+					},
+					{
+						"name": "Restet",
+						"type": "SqlServerStoredProcedure",
+						"dependsOn": [
+							{
+								"activity": "ForEach1",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.12:00:00",
+							"retry": 0,
+							"retryIntervalInSeconds": 30,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"typeProperties": {
+							"storedProcedureName": "[[dbo].[reset_status]"
+						},
+						"linkedServiceName": {
+							"referenceName": "LS_Onpremsqlserver",
+							"type": "LinkedServiceReference"
+						}
 					}
 				],
 				"policy": {
@@ -414,9 +441,9 @@
 			},
 			"dependsOn": [
 				"[concat(variables('factoryId'), '/datasets/LS_SQLServerLookup')]",
+				"[concat(variables('factoryId'), '/linkedServices/LS_Onpremsqlserver')]",
 				"[concat(variables('factoryId'), '/datasets/DS_SourceCopydata')]",
-				"[concat(variables('factoryId'), '/datasets/DS_DestinationBronze')]",
-				"[concat(variables('factoryId'), '/linkedServices/LS_Onpremsqlserver')]"
+				"[concat(variables('factoryId'), '/datasets/DS_DestinationBronze')]"
 			]
 		}
 	]
