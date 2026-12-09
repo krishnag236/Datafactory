@@ -23,7 +23,6 @@
 				"     allowSchemaDrift: true,",
 				"     validateSchema: false,",
 				"     ignoreNoFilesFound: false,",
-				"     wildcardPaths:['*/*/*/*.csv'],",
 				"     partitionBy('hash', 1)) ~> source1"
 			]
 		}
