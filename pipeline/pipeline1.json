@@ -23,6 +23,14 @@
 								"value": "'@{utcNow()}'",
 								"type": "Expression"
 							}
+						},
+						"datasetParameters": {
+							"source1": {
+								"cpdate": {
+									"value": "@utcNow()",
+									"type": "Expression"
+								}
+							}
 						}
 					},
 					"compute": {
