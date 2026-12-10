@@ -15,8 +15,11 @@
 			"sinks": [],
 			"transformations": [],
 			"scriptLines": [
+				"parameters{",
+				"     df_date as string",
+				"}",
 				"source(output(",
-				"          cid as integer,",
+				"          cid as short,",
 				"          cname as string,",
 				"          clocation as string",
 				"     ),",

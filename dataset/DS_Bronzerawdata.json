@@ -5,12 +5,20 @@
 			"referenceName": "LS_DestinationGen2",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"cpdate": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "DelimitedText",
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "cust/2026/12/09",
+				"folderPath": {
+					"value": "cust/@{formatDateTime(dataset().cpdate,'yyyy')}/@{formatDateTime(dataset().cpdate,'MM')}/@{formatDateTime(dataset().cpdate,'dd')}",
+					"type": "Expression"
+				},
 				"fileSystem": "bronze"
 			},
 			"columnDelimiter": ",",
