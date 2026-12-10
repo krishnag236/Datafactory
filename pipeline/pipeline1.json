@@ -20,14 +20,14 @@
 						"type": "DataFlowReference",
 						"parameters": {
 							"df_date": {
-								"value": "'@{utcNow()}'",
+								"value": "'@{addHours(utcNow(),-5)}'",
 								"type": "Expression"
 							}
 						},
 						"datasetParameters": {
 							"source1": {
 								"cpdate": {
-									"value": "@utcNow()",
+									"value": "@addHours(utcNow(),-5)",
 									"type": "Expression"
 								}
 							}

@@ -12,7 +12,15 @@
 					"name": "source1"
 				}
 			],
-			"sinks": [],
+			"sinks": [
+				{
+					"dataset": {
+						"referenceName": "DS_Cust_Silversink",
+						"type": "DatasetReference"
+					},
+					"name": "silverdataload"
+				}
+			],
 			"transformations": [
 				{
 					"name": "window1"
@@ -26,7 +34,8 @@
 			],
 			"scriptLines": [
 				"parameters{",
-				"     df_date as string",
+				"     df_date as string,",
+				"     p_folderpath as string",
 				"}",
 				"source(output(",
 				"          cid as short,",
@@ -52,7 +61,14 @@
 				"     ),",
 				"     partitionBy('hash', 1),",
 				"     skipDuplicateMapInputs: true,",
-				"     skipDuplicateMapOutputs: true) ~> select1"
+				"     skipDuplicateMapOutputs: true) ~> select1",
+				"select1 sink(allowSchemaDrift: true,",
+				"     validateSchema: false,",
+				"     umask: 0022,",
+				"     preCommands: [],",
+				"     postCommands: [],",
+				"     skipDuplicateMapInputs: true,",
+				"     skipDuplicateMapOutputs: true) ~> silverdataload"
 			]
 		}
 	}

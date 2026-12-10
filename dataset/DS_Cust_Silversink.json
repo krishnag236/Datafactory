@@ -1,0 +1,26 @@
+{
+	"name": "DS_Cust_Silversink",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_DestinationGen2",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"folderPath": {
+					"value": "cust/@{formatDateTime(addHours(utcNow(),-5),'yyyy/MM/dd')}",
+					"type": "Expression"
+				},
+				"fileSystem": "silver"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
