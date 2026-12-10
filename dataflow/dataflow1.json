@@ -34,8 +34,7 @@
 			],
 			"scriptLines": [
 				"parameters{",
-				"     df_date as string,",
-				"     p_folderpath as string",
+				"     df_date as string",
 				"}",
 				"source(output(",
 				"          cid as short,",
